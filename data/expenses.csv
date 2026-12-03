@@ -1,0 +1,51 @@
+Transaction_ID,Date,Amount,Category,Description,Payment_Method
+TXN20261203102736803200,2026-11-03,50.0,Food,puff at canteen,Cash
+TXN20261203102805799540,2026-11-04,55.0,Food,puff at canteen,Credit Card
+TXN20261203103822366592,2026-11-05,20.0,Health,tablet,Cash
+TXN20261203103853129444,2026-11-06,30.0,Food,after college ,UPI
+TXN20261203103925321603,2026-11-08,150.0,Travel,bus ticket,Cash
+TXN20261203103952191747,2026-11-15,1000.0,Education,exam fees,UPI
+TXN20261203104144652088,2026-11-17,213.0,Bills,light bill,Cash
+TXN20261203104236938705,2026-11-20,500.0,Entertainment,movie and party,Cash
+TXN20261203104332482155,2026-11-24,900.0,Other,mobile recharge,Net Banking
+TXN20261203104413680563,2026-11-28,7500.0,Bills,PG rent,Debit Card
+SAMPLE001,2026-12-03,1568.0,Travel,Fuel,Cash
+SAMPLE002,2026-11-29,1558.0,Education,Books,UPI
+SAMPLE003,2026-12-02,111.0,Bills,Electricity,Cash
+SAMPLE004,2026-11-17,1282.0,Education,Books,Cash
+SAMPLE005,2026-11-26,969.0,Bills,Mobile recharge,Debit Card
+SAMPLE006,2026-11-09,1700.0,Food,Breakfast,Credit Card
+SAMPLE007,2026-11-25,368.0,Health,Medicine,Debit Card
+SAMPLE008,2026-12-01,828.0,Travel,Bus fare,Debit Card
+SAMPLE009,2026-11-14,591.0,Health,Medicine,Credit Card
+SAMPLE010,2026-11-04,825.0,Travel,Bus fare,Debit Card
+SAMPLE011,2026-11-15,443.0,Health,Medicine,UPI
+SAMPLE012,2026-11-09,642.0,Education,Books,Cash
+SAMPLE013,2026-11-21,619.0,Travel,Cab,Debit Card
+SAMPLE014,2026-11-22,777.0,Shopping,Clothes,Debit Card
+SAMPLE015,2026-11-14,1350.0,Travel,Auto fare,Cash
+SAMPLE016,2026-11-19,827.0,Shopping,Accessories,Cash
+SAMPLE017,2026-11-07,1623.0,Health,Medicine,Cash
+SAMPLE018,2026-11-08,696.0,Food,Snacks,Debit Card
+SAMPLE019,2026-11-27,1920.0,Travel,Fuel,Cash
+SAMPLE020,2026-11-21,1861.0,Other,Miscellaneous,Cash
+SAMPLE021,2026-11-29,555.0,Entertainment,Subscription,Debit Card
+SAMPLE022,2026-11-05,1245.0,Bills,Internet,Debit Card
+SAMPLE023,2026-11-29,1093.0,Education,Stationery,UPI
+SAMPLE024,2026-11-06,274.0,Food,Breakfast,Cash
+SAMPLE025,2026-11-14,180.0,Bills,Internet,Credit Card
+SAMPLE026,2026-11-17,564.0,Other,Personal expense,UPI
+SAMPLE027,2026-11-09,1362.0,Entertainment,Games,UPI
+SAMPLE028,2026-11-20,373.0,Entertainment,Games,UPI
+SAMPLE029,2026-11-17,1610.0,Entertainment,Movie,UPI
+SAMPLE030,2026-11-07,1358.0,Entertainment,Subscription,Cash
+SAMPLE031,2026-11-22,1611.0,Shopping,Clothes,UPI
+SAMPLE032,2026-11-18,89.0,Health,Medicine,Debit Card
+SAMPLE033,2026-11-26,168.0,Entertainment,Movie,UPI
+SAMPLE034,2026-11-10,1045.0,Travel,Bus fare,Cash
+SAMPLE035,2026-11-12,1023.0,Shopping,Groceries,Cash
+SAMPLE036,2026-11-17,1836.0,Entertainment,Subscription,Credit Card
+SAMPLE037,2026-11-04,1154.0,Education,Course fees,Cash
+SAMPLE038,2026-11-21,1425.0,Entertainment,Subscription,Debit Card
+SAMPLE039,2026-11-05,1109.0,Other,Miscellaneous,UPI
+SAMPLE040,2026-11-26,181.0,Education,Stationery,UPI
